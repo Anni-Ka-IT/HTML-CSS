@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+
+	<title>The Voyager </title>
+
+	<style>
+body {
+background-color: SteelBlue;
+font-family:Times New Roman;
+}
+
+h1{
+font-size: 50pt;
+color: white;
+text-align: center;
+background-color: DodgerBlue;
+}
+
+h2{
+font-size: 30pt;
+color: white;
+text-align: center;
+}
+
+h3{
+font-size: 20pt;
+color: white;
+text-align: center;
+}
+
+p{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+ul{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+li{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+footer{
+color: white;
+font-size: 10pt;
+}
+	</style>
+
+</head>
+
+<body>
+  <a href="Voyager.html"> <img src="https://images.unsplash.com/photo-1741107788017-80a0b6d04e1e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHBsYW5lJTIwbG9nb3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="Heading Image" align=left width=76 height=76> </a>
+	
+	<h1>The Voyager</h1>
+	<nav>
+		<ul style="list-style-type:none; text-align: center;">
+
+<li style="display: inline; padding:50px"><a href="Voyager.html">Home</a></li>
+
+<li style="display: inline; padding:50px"><a href="England.html">England</a></li>
+
+<li style="display: inline; padding:50px"><a href="Scotland.html">Scotland</a></li>
+
+<li style="display: inline; padding:50px"><a href="Wales.html">Wales</a></li>
+
+<li style="display: inline; padding:50px"><a href="Northern Ireland.html">Northern Ireland</a></li>
+</ul>
+	</nav>
+
+
+<h1>Welcome to the UK!</h1>
+
+
+<p> Travel the UK and discover charming places to visit, amazing history, gorgeous cities, and beautiful countrysides. Whether you want to see famous landmarks like Big Ben or explore small, cozy villages, there is something for everyone. Visit buzzing cities, amazing coastal escapes, or even visit ancient castles. Your holiday, your way!</p>
+	<p align = center>
+	<img src="https://images.unsplash.com/photo-1666293937306-c84374b83e8d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHVrfGVufDB8fDB8fHww" alt="Voyager" width=300 height=200p>
+	<img src="https://plus.unsplash.com/premium_photo-1671734045856-88673602ef20?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8VUt8ZW58MHx8MHx8fDA%3D" alt="Voyager" width=300 height=200>
+	<img src="https://images.unsplash.com/photo-1610107318580-5a0973dba70d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8V2FsZXN8ZW58MHx8MHx8fDA%3D" alt="Voyager" width=300 height=200>
+	</p>
+
+	<hr>
+	
+
+  <p></p>
+
+    <h2>Where will we take you?</h2>
+	
+   
+<p><u><b>England</b></u> – England offers a rich blend of history, culture, and natural beauty, from the grandeur of London’s royal landmarks and bustling markets to the tranquil charm of the Cotswolds and the picturesque lakes of Cumbria. Beyond the capital, visitors can uncover medieval castles, seaside towns, and vibrant cities like Manchester and Bath, each with its own unique story to tell.</p>
+
+<p><u><b>Scotland</b></u> –  Scotland, with its breathtaking highlands and mysterious lochs, invites travellers to wander through ancient landscapes and explore cities like Edinburgh and Glasgow, where tradition meets creativity. From the haunting beauty of Glencoe to the serene waters of Loch Ness, every corner of Scotland feels steeped in legend.</p>
+
+<p><u><b>Wales</b></u> – Wales, known for its rugged coastline, dramatic mountain ranges, and proud Celtic heritage, offers adventure and peace in equal measure — climb to the summit of Mount Snowdon, discover ancient fortresses like Conwy Castle, or stroll along the Pembrokeshire Coast Path for sweeping sea views.</p>
+
+<p><u><b>Northern Ireland</b></u> - Northern Ireland enchants with its striking scenery and compelling history — the Giant’s Causeway stands as a geological wonder shaped by myth, while Belfast buzzes with renewed energy, rich culture, and heartfelt hospitality. Whether exploring historic streets, wild landscapes, or coastal paths, every nation of the United Kingdom offers something distinct and deeply memorable.</p>
+
+</h3>
+
+</ul>
+<h2>Promotions and Deals</h2>
+ <p>Family package deal-£50 off per person</p>
+ <p>20% off full package deals when booked 10 months in advance</p>
+ <p>Book with us 7 times, get a free hotel room in your next getaway!</p>
+    <p align = center>
+	<img src="https://thumbs.dreamstime.com/z/cartoon-map-united-kingdom-travel-illustration-british-landmarks-buildings-food-plants-funny-tourist-infographics-198094972.jpg" alt="Voyager" width=300 height=400p>
+	
+	</p>
+	<hr>
+	
+  
+
+  <footer>Copyright &copy; The Voyager</footer>
+  </body>
+</html>
+
