@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+
+	<title> </title>
+
+	<style>
+body {
+background-color: SteelBlue;
+font-family:Times New Roman;
+}
+
+h1{
+font-size: 50pt;
+color: white;
+text-align: center;
+background-color: DodgerBlue;
+}
+
+h2{
+font-size: 30pt;
+color: white;
+text-align: center;
+}
+
+h3{
+font-size: 20pt;
+color: white;
+text-align: center;
+}
+
+p{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+ul{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+li{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+footer{
+color: white;
+font-size: 10pt;
+}
+	</style>
+
+</head>
+
+<body>
+ <a href="Voyager.html"> <img src="https://plus.unsplash.com/premium_photo-1712641999812-7e048f141d78?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFwJTIwb2YlMjBVS3xlbnwwfHwwfHx8MA%3D%3D" alt="Heading Image" align=left width=76 height=76> </a>
+ 
+
+ 
+	<h1>The Voyager</h1>
+	<nav>
+		<ul style="list-style-type:none; text-align: center;">
+
+<li style="display: inline; padding:50px"><a href="Voyager.html">Home</a></li>
+
+<li style="display: inline; padding:50px"><a href="England.html">England</a></li>
+
+<li style="display: inline; padding:50px"><a href="Scotland.html">Scotland</a></li>
+
+<li style="display: inline; padding:50px"><a href="Wales.html">Wales</a></li>
+
+<li style="display: inline; padding:50px"><a href="Northern Ireland.html">Northern Ireland</a></li>
+
+</ul>
+	</nav>
+	
+	
+	<h1>Wales</h1>
+<hr>
+
+<p>Wales is a land of stunning natural beauty, rich history, and warm hospitality, offering something for visitors of all ages. Families can explore ancient castles like Caernarfon and Conwy, ride the scenic Snowdon Mountain Railway, or enjoy sandy beaches along the Pembrokeshire Coast. Adventure seekers will love ziplining over quarries, hiking through Snowdonia National Park, or exploring underground caves. For those who prefer a slower pace, there are charming villages, cozy tea rooms, and breathtaking countryside views. With its blend of culture, outdoor fun, and historic landmarks, Wales is a destination where every visitor can find something to enjoy.</p>
+
+<hr>
+
+ <h2><b><u>Where should you visit?</u></b></h2>
+
+
+<h3>For families and sightseers</h3>
+
+<p align = center>
+<img src="https://media.istockphoto.com/id/655066792/photo/clogwyn-station-on-mount-snowdon-from-llanberis-path.jpg?s=612x612&w=0&k=20&c=7UYIRzhTf3MgzyTcx3n-GDPXF1f1QZZO8N6oNSKcVYM=" alt="PetShop2" width=200 height=150 >
+<img src="https://media.istockphoto.com/id/1809023085/photo/ancient-carnarfon-castle-in-wales-uk.jpg?s=612x612&w=0&k=20&c=ZU1Z8kS335Jn3Qwr5awiPYkTlLQzPtYgGRTg6eE8BZc=" alt="PetShop2" width=200 height=150>
+<img src="https://media.istockphoto.com/id/2157332004/photo/aerial-view-of-cardiff-bay-with-the-city-centre-in-the-background.jpg?s=612x612&w=0&k=20&c=nf3eSz662b4iWQtTdkONjrWcsYtHRMsQzARARjkP2Gw=" alt="PetShop2" width=200 height=150 >
+
+	</p>
+	
+	
+<ul style = "list-style-type: disc">
+<li><b>Explore <i>Caernarfon Castle</i>:</b> <u>Adult</u>: £14.50, <u>Junior (5–17)/Student</u>: £10.10, <u>Family (2 adults and up to 3 children)</u>: £46.40</i></li>
+<li><b>Take a trip on the <i>Snowdon Mountain Railway</i> for stunning views from Wales’ highest peak:</b><u>Adult Return</u>: £36.00 (to Clogwyn) /£45.00 (to Summit), <u>Child Return</u>: £26.00 (to Clogwyn) / £35.00 (to Summit)</li>
+<li><b>Stroll through Cardiff Bay, packed with restaurants, shops, and family attractions:</b></li>
+
+</ul>
+
+<hr>
+
+
+<h3>For children ages 6 - 11</h3>
+<p align = center>
+<img src="https://media.istockphoto.com/id/1347729291/photo/historical-buildings-of-the-coal-mine-wieczorek-in-katowice-silesia-poland-old-brick.jpg?s=612x612&w=0&k=20&c=01_-8B7IlfJImA07Fy3nk0vHkqAd68F6NJifQP5JYFY=" alt="PetShop2" width=200 height=150 >
+<img src="https://media.istockphoto.com/id/2225946100/photo/tenby-south-wales.jpg?s=612x612&w=0&k=20&c=jAxclDD8D0QGvO_j4Ea2OEJoW9DVr9XpRYclC30vNsQ=" alt="PetShop2" width=200 height=150>
+</p>
+
+<ul style = "list-style-type: disc">
+<li><b>Go underground on a fun guided tour at <i>The Big Pit National Coal Museum</b></i></li>
+<li><b>Build sandcastles on the beaches of <i>Tenby</i> and <i>Llandudno.</b></i></li>
+
+</ul>
+<hr>
+
+<h3>For adventure seekers</h3>
+<p align = center>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRse0LTUSZJz6kfjT1yG3aWJy-DLBASG4CmXg&s" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1598541577813-c4ba44d3c590?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8UGVtYnJva2VzaGlyZSUyMGNvYXN0bGluZSUyMGNvYXN0ZWVyaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://plus.unsplash.com/premium_photo-1676587140469-d395aad5f652?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8RGFuJTIweXIlMjBPZ29mJTIwQ2F2ZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150 >
+</p>
+
+<ul style = "list-style-type: disc">
+<li><b>Fly over a quarry on the <i>Zip World Velocity 2</i>, the fastest zipline in the world:</b>From <u>£92</u>, book early due to high demand.</li>
+<li><b>Try coasteering (cliff jumping and sea swimming) along the <i>Pembrokeshire coastline</i>:</b>From <u>£40</u> per adult, <u>£25</u> per child</li>
+<li><b>Explore the <i>Dan yr Ogof Caves</i>, one of Europe’s most spectacular underground cave systems:</b><u>£21.95</u> per adult, <u>£16.95</u> per child (3–16 years)</li>
+
+</ul>
+<hr>
+
+<h3>For leisure and relaxation</h3>
+<p align = center>
+<img src="https://media.istockphoto.com/id/173565488/photo/country-manor-house.webp?a=1&b=1&s=612x612&w=0&k=20&c=gTjUyN3esjAV8Es6jeFlvmyNh7zVH4_4d-nBSK__GKs=" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1647160334722-9a1c821656fc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8QnJlY29uJTIwQ2FuYWx8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nrbrrg0ludx8qEgMBUEsbBzo4IxJiTrClRupZxcClaUnXpGfvg5X1QcvbVBLXy9CNSJj9nMFtM75VctjsdD9QaCMmsYLHOzUDoVdeAi12vzdWLlCYXE2dlU4VE3DhweU3VulJc=w270-h312-n-k-no" alt="PetShop2" width=200 height=150>
+</p>
+<ul style = "list-style-type: disc">
+<li><b>Unwind at a spa hotel in the countryside or along the coast, such as <i>The Lake Country House Hotel & Spa.</i></b><u>£92.50 – £255</u> per person per night for bed & breakfast</li>
+<li><b>Take peaceful walks through <i>Bodnant Garden</i> or the <i>Brecon Canal</i> paths surrounded by lush scenery.<b></li>
+<li><b>Visit the <i>Pembrokeshire Coast National Park</i> for quiet beaches, gentle coastal paths, and sea views.</li>
+<li>Enjoy traditional Welsh afternoon tea in a cozy café or manor house.</b></li>
+</ul>
+
+<hr>
+
+
+<h3>For the foodies</h3>
+<p align = center>
+<img src="https://media.istockphoto.com/id/91679590/photo/welsh-cakes-and-tea.webp?a=1&b=1&s=612x612&w=0&k=20&c=LHgP8p0-SscHLDJQy2JsoXsK3PqTbeJATnr2fzV5NVU=" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1669908978664-485e69bc26cd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNoZWVzZXMlMjB3ZWxzaHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1604909053259-c5952d9a0feb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y3JhYiUyMHRvJTIwb3lzdGVyc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+</p>
+<ul style = "list-style-type: disc">
+<li><b>Taste classic Welsh dishes like cawl, Welsh cakes, and bara brith, perfect for a cozy meal or afternoon tea.</b></li>
+<li><b>Explore Cardiff Central Market and Swansea Market for local produce, cheeses, and baked goods.</b></li>
+<li><b>Enjoy fresh seafood along the Pembrokeshire and Cardigan Bay coasts, from crab to oysters.</b></li>
+<li><b>Follow the Welsh Cheese and Whisky Trails to sample Caerphilly cheese and Penderyn whisky.</b></li>
+
+</ul>
+
+<hr>
+
+ <footer>Copyright &copy; The Voyager</footer>
+  </body>
+</html>
+
