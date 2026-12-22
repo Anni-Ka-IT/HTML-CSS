@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+
+	<title> </title>
+
+	<style>
+body {
+background-color: SteelBlue;
+font-family:Times New Roman;
+}
+
+h1{
+font-size: 50pt;
+color: white;
+text-align: center;
+background-color: DodgerBlue;
+}
+
+h2{
+font-size: 30pt;
+color: white;
+text-align: center;
+}
+
+h3{
+font-size: 20pt;
+color: white;
+text-align: center;
+}
+
+h4{
+font-size: 16pt;
+color: white;
+text-align: left;
+}
+
+p{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+ul{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+li{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+table{
+bordercolor: white;
+text-align: center;
+}
+
+th{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+td{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+footer{
+color: white;
+font-size: 10pt;
+}
+	</style>
+
+</head>
+
+<body>
+ <a href="Voyager.html"> <img src="https://plus.unsplash.com/premium_photo-1712641999812-7e048f141d78?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFwJTIwb2YlMjBVS3xlbnwwfHwwfHx8MA%3D%3D" alt="Heading Image" align=left width=76 height=76> </a>
+ 
+
+ 
+	<h1>The Voyager</h1>
+	<nav>
+		<ul style="list-style-type:none; text-align: center;">
+
+<li style="display: inline; padding:50px"><a href="Voyager.html">Home</a></li>
+
+<li style="display: inline; padding:50px"><a href="England.html">England</a></li>
+
+<li style="display: inline; padding:50px"><a href="Scotland.html">Scotland</a></li>
+
+<li style="display: inline; padding:50px"><a href="Wales.html">Wales</a></li>
+
+<li style="display: inline; padding:50px"><a href="Northern Ireland.html">Northern Ireland</a></li>
+</ul>
+	</nav>
+	
+	
+	<h1>England</h1>
+<hr>
+
+	<p>From the bustling energy of London to the peaceful charm of the English countryside, England offers something for every traveler. Discover iconic landmarks like Big Ben and Buckingham Palace, dive into history at world-class museums, or experience the thrill of a West End theatre show. Beyond the capital, wander through the rolling hills of the Cotswolds, explore ancient cities like Bath and York, or relax by the stunning southern coastline. England combines tradition, culture, and adventure in a way that leaves every visitor inspired.</p>
+	
+	<hr>
+
+	
+
+ <h2><b><u>Where should you visit?</u></b></h2>
+
+  <h3><i>Tower of London, London</i></h3>
+  <p>Step into one of Britain’s most iconic landmarks, where over 1,000 years of royal history come alive. Explore the mighty fortress, see the dazzling Crown Jewels up close, and walk the same paths once taken by kings, queens, and prisoners.</p>
+  <table style="align :center; text-align :center; color :white; width: 100%;" border="1" >
+    <tr>
+      <th>Ticket type</th>
+      <th>One Adult</th>
+	   <th>One Child(5-15)</th>
+	    <th>Family of Four (2 Adults + 2 Children)</th>
+    </tr>
+    <tr>
+      <td>Standard admission</td>
+      <td> £34.80 </td>
+	   <td>£17.90 </td>
+      <td> £104.40 </td>
+    </tr>
+	<p align=center><img src="https://images.unsplash.com/photo-1590506903984-49154c7ce1a0?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFRvd2VyJTIwb2YlMjBMb25kb24lMkMlMjBMb25kb258ZW58MHx8MHx8fDA%3D" alt="PetShop2" width=200 height=150></p>
+	</table>
+	
+<h4>Opening times</h4>
+    <ul style = "list-style-type: disc">
+      <li>Sunday & Monday: 10:00 AM – 5:30 PM</li>
+	  <li>Tuesday to Saturday: 9:00 AM – 5:30 PM</li>
+    </ul>
+	
+	
+
+	<h3><i>The British Museum, London</i></h3>
+	<p>Discover treasures from around the world in the heart of London. From the Rosetta Stone to Egyptian mummies and ancient Greek sculptures, the museum offers a fascinating journey through human history and culture.</p>
+  <table style="align :center; text-align :center; color :white; width: 100%;" border="1" >
+    <tr>
+      <th>Ticket type</th>
+      <th>One Adult</th>
+	   <th>One Child(5-15)</th>
+	    <th>Family of Four (2 Adults + 2 Children)</th>
+    </tr>
+    <tr>
+      <td>General admission</td>
+      <td> Free Entry</td>
+	   <td> Free Entry </td>
+      <td> Free Entry </td>
+    </tr>
+	<p align=center><img src="https://plus.unsplash.com/premium_photo-1694475251117-25670174eb58?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8VGhlJTIwQnJpdGlzaCUyME11c2V1bSUyQyUyMExvbmRvbnxlbnwwfHwwfHx8MA%3D%3D" alt="PetShop2" width=200 height=150></p>
+	</table>
+	
+<h4>Opening times</h4>
+    <ul style = "list-style-type: disc">
+      <li>Everyday: 10:00 AM – 5:00 PM</li>
+	  <li>Fridays extended hours </li>
+    </ul>
+	
+	
+	
+	  <h3><i>Stonehenge, Wiltshire</i></h3>
+	  <p>Marvel at the mystery of Stonehenge, a prehistoric monument that has stood for over 4,000 years. Surrounded by rolling countryside, this ancient stone circle continues to intrigue visitors with its secrets of ritual, ceremony, and ancient engineering.</p>
+   <table style="align :center; text-align :center; color :white; width: 100%;" border="1" >
+    <tr>
+      <th>Ticket type</th>
+      <th>One Adult</th>
+	   <th>One Child(5-15)</th>
+	    <th>Family of Four (2 Adults + 2 Children)</th>
+    </tr>
+    <tr>
+      <td>Standard admission</td>
+      <td> £28.50 </td>
+	   <td>£18.00 </td>
+      <td> £75.00 </td>
+    </tr>
+	<p align=center><img src="https://images.unsplash.com/photo-1716212832718-d6402cc93fc6?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8U3RvbmVoZW5nZSUyQyUyMFdpbHRzaGlyZXxlbnwwfHwwfHx8MA%3D%3D" alt="PetShop2" width=200 height=150></p>
+	</table>
+	
+<h4>Opening times</h4>
+    <ul style = "list-style-type: disc">
+      <li>1 April – 30 September: 9:30 AM – 7:00 PM</li>
+	  <li>1 October – 31 March: 9:30 AM – 5:00 PM </li>
+    </ul>
+	
+	
+	
+	  
+	  <h3><i>Hadrian’s Wall, Northumberland</i></h3>
+ <p>Stretching across the dramatic northern countryside, Hadrian’s Wall is one of Britain’s greatest Roman monuments. A UNESCO World Heritage Site, it offers scenic walking trails, ancient ruins, and a glimpse into life nearly 2,000 years ago.</p>
+  <table style="align :center; text-align :center; color :white; width: 100%;" border="1" >
+    <tr>
+      <th>Ticket type</th>
+      <th>One Adult</th>
+	   <th>One Child(5-17)</th>
+	    <th>Family of Four (2 Adults + 2 Children)</th>
+    </tr>
+	<p align=center><img src="https://www.intrepidtravel.com/adventures/wp-content/uploads/2022/03/UK_Hadrians-Wall_800x450.jpg" alt="PetShop2" width=200 height=150></p>
+    <tr>
+      <td>Standard admission</td>
+      <td> £9.50 </td>
+	   <td>£5.50 </td>
+      <td> £24.50 </td>
+    </tr>
+	</table>
+	
+<h4>Opening times</h4>
+    <ul style = "list-style-type: disc">
+      <li>Open everyday: 10:00 AM – 4.00 PM</li>
+    </ul>
+	
+	
+<hr>
+
+  
+<h2><b><u>Restaurantes, markets and what to eat.</u></b></h2>
+
+<ol>
+  <h3><li><i>Borough Market</i></li></h3>
+  <img src="https://media.istockphoto.com/id/458941617/photo/borough-market.jpg?s=612x612&w=0&k=20&c=K6HUHtlklNF2HL7rdZ0yKE5cKfPVvSOcxQxw_WTjDhE=" alt="PetShop2" width=200 height=150 align=right>
+    <ul style = "list-style-type: square">
+      <li>A food lover’s paradise with flavors from around the world and the best of British produce.</li>
+      <li>Vibrant stalls offering artisanal cheeses, fresh bread, street food, and gourmet treats.</li>
+	  <li>An immersive experience, not just a market, with tastes to discover at every corner.</li>
+      <li>A lively atmosphere that makes you feel like a part of London.</li>
+          </li>
+    </ul>
+    </li>
+      <h3><li><i>Cornish Pasty Shops, Cornwall</i></li></h3>
+	    <img src="https://media.istockphoto.com/id/523217497/photo/butchers-shop-cornish-pasties.jpg?s=612x612&w=0&k=20&c=p4iMEv_g97Lv2PEK22JgLxXr4CmkEhHC3MhsqxUYq94=" alt="PetShop2" width=200 height=150 align=right>
+      <ul style = "list-style-type: square">
+        <li>Taste the authentic Cornish pasty, baked fresh using traditional recipes handed down for generations.</li>
+		<li>Enjoy a hearty and filling meal that’s perfect for exploring Cornwall’s dramatic coastline or quaint villages.</li>
+		<li>Made with locally sourced ingredients, ensuring every bite is full of rich, regional flavor.</li>
+		<li>Experience a true taste of Cornish culture, a culinary tradition that’s been loved for centuries.</li>
+			</li>
+      </ul>
+      </li>
+      <h3><li><i>The Ritz</i></li></h3>
+	  	    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHzg9CWiU4W4nPrQOexed8P8En1BLCp9SYqg&s" alt="PetShop2" width=200 height=150 align=right>
+      <ul style = "list-style-type: square">
+        <li>Unforgettable experience combining world-class cuisine with timeless elegance.</li>
+          <li>Opulent dining rooms featuring crystal chandeliers and fine artwork.</li>
+            <li>Exquisite dishes made with the finest ingredients.</li>
+            <li>Impeccable service that makes every guest feel like royalty.</li>
+			<li>Historic and sophisticated setting, perfect for afternoon tea or a gourmet meal.</li>
+			</li>
+      </ul>
+      </li>
+	  <h3><li><i>Bristol Harbourside</i></li></h3>
+	  	<img src="https://images.unsplash.com/photo-1630344993617-25f61aa32666?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YnJpc3RvbCUyMGhhcmJvdXJzaWRlJTIwY2FmZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000" alt="PetShop2" width=200 height=150 align=right>
+    <ul style = "list-style-type: square">
+      <li>Dine by the water while enjoying fresh seafood caught locally and prepared to perfection.</li>
+	  <li>Discover lively cafés, bars, and restaurants that offer a mix of international and British cuisine.</li>
+	  <li>Enjoy stunning views of the marina and historic waterfront, creating the perfect setting for both casual lunches and special evenings.</li>
+	 
+          </li>
+    </ul>
+    </li>
+</ol>
+
+
+
+
+ <footer>Copyright &copy; The Voyager</footer>
+  </body>
+</html>
+
