@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+
+	<title>The Voyager </title>
+
+	<style>
+body {
+background-color: SteelBlue;
+font-family:Times New Roman;
+}
+
+h1{
+font-size: 50pt;
+color: white;
+text-align: center;
+background-color: DodgerBlue;
+}
+
+h2{
+font-size: 30pt;
+color: white;
+text-align: center;
+}
+
+h3{
+font-size: 20pt;
+color: white;
+text-align: center;
+}
+
+p{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+ul{
+font-size: 15pt;
+color: white;
+text-align: center;
+}
+
+li{
+font-size: 15pt;
+color: white;
+text-align: left;
+}
+
+footer{
+color: white;
+font-size: 10pt;
+}
+	</style>
+
+</head>
+
+<body>
+   <a href="Voyager.html"> <img src="https://plus.unsplash.com/premium_photo-1712641999812-7e048f141d78?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFwJTIwb2YlMjBVS3xlbnwwfHwwfHx8MA%3D%3D" alt="Heading Image" align=left width=76 height=76> </a>
+	
+	<h1>The Voyager</h1>
+	<nav>
+		<ul style="list-style-type:none; text-align: center;">
+
+<li style="display: inline; padding:50px"><a href="Voyager.html">Home</a></li>
+
+<li style="display: inline; padding:50px"><a href="England.html">England</a></li>
+
+<li style="display: inline; padding:50px"><a href="Scotland.html">Scotland</a></li>
+
+<li style="display: inline; padding:50px"><a href="Wales.html">Wales</a></li>
+
+<li style="display: inline; padding:50px"><a href="Northern Ireland.html">Northern Ireland</a></li>
+</ul>
+	</nav>
+	<h1>Scotland</h1>
+<hr>	
+	<p>Scotland invites you to step into a land of dramatic beauty, rich history, and vibrant culture. Wander through the breathtaking Highlands, where towering mountains and serene lochs create unforgettable views. Explore ancient castles that whisper stories of battles and legends, from Edinburgh Castle to the romantic ruins of Urquhart. And when it’s time for something modern, enjoy world-class shopping in cities like Glasgow and Edinburgh, where traditional Scottish charm meets contemporary style. Whether you seek adventure, history, or a touch of luxury, Scotland offers an experience like no other.</p>
+
+ <hr>
+ 
+  <h2><b><u>Where should you visit?</u></b></h2>
+
+   <h3>For families and sightseers</h3>
+<p align = center>
+<img src="https://images.unsplash.com/photo-1535448033526-c0e85c9e6968?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZWRpbmJ1cmdoJTIwY2FzdGxlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1546867042-cdba19743124?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Um95YWwlMjBNaWxlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1607602274619-4503f0c2444c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8TG9jaCUyME5lc3N8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1581463215923-cac6705588be?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8U3RpcmxpbmclMjBDYXN0bGV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+</p>
+	
+	
+<ul style = "list-style-type: disc">
+<li><b>Explore <i>Edinburgh Castle</i>, a historic fortress offering panoramic views of the city.</b>: <u>Adult</u> (16–64): £21.50 online, <u>Child</u> (7–15): £13.00 online, <u>Family (2 adults, 2 children)</u>: £62.00 online.</li>
+<li><b>Wander the <i>Royal Mile</i>, filled with street performers, shops, and hidden closes.</b></li>
+<li><b>Take a cruise on <i>Loch Ness</i> and keep an eye out for its legendary monster!</b>  <u>Enchantment (50 minutes)</u>: £20.00 and <u>Freedom (2 hours)</u>: £31.50.</li>
+<li><b>Visit <i>Stirling Castle</i> to learn about Scotland’s royal history and famous battles:</b><u>Adult</u>: £18.50 online, <u>Child (7–15)</u>: £11.00 online, <u>Children under 7</u>: Free</li>
+
+
+</ul>
+
+<hr>
+
+
+<h3>For the children</h3>
+<p align = center>
+<img src="https://media.istockphoto.com/id/1275540868/photo/family-time.webp?a=1&b=1&s=612x612&w=0&k=20&c=JhpOX_mfoiDMteGhBzesqTMfiRAgsssgBwpxmin3Ye4=" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1727409491394-7e90350a5ff9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8SmFjb2JpdGUlMjBTdGVhbSUyMFRyYWlufGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://media.istockphoto.com/id/1161350279/photo/fairy-pools-glen-brittle-isle-of-skye-scotland-uk.webp?a=1&b=1&s=612x612&w=0&k=20&c=Pp_Kurmmm9yNkRwbOcekqvg7fZPV0Tryqb4Mrh3eaWc=" alt="PetShop2" width=200 height=150>
+</p>
+
+<ul style = "list-style-type: disc">
+<li><b>Meet animals and enjoy family rides at <i>Blair Drummond Safari Park:</i></b><u>Adults</u>: £22.50, <u>Children (3–15)</u>: £16.00, <u>Under 3s</u>: Free</li>
+<li><b>Ride the <i>Jacobite Steam Train</i>, known as the real-life Hogwarts Express.</b></li>
+<li><b>Explore the magical Fairy Glen on the <i>Isle of Skye</i>:</b><u>Standard Adult</u>: £69.00, <u>Standard Child (16 or under)</u>: £39.00</li>
+
+
+</ul>
+<hr>
+
+<h3>For adventure seekers</h3>
+<p align = center>
+<img src="https://plus.unsplash.com/premium_photo-1700141570570-22c02f4b654f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QmVuJTIwTmV2aXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1661357117363-6df13e644f79?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8a2F5YWtpbmclMjBvciUyMHBhZGRsZWJvYXJkaW5nJTIwb24lMjB0aGUlMjBsb2Noc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1633707167682-9068729bc84c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bW91bnRhaW4lMjBiaWtpbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1545212585-9c42851649a2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29hc3RlZXJpbmclMkMlMjByb2NrJTIwY2xpbWJpbmclMkMlMjBvciUyMGNhbnlvbmluZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1570422593863-bd38ef7ce050?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVkJTIwZGVlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+</p>
+
+<ul style = "list-style-type: disc">
+<li><b>Hike through the dramatic <i>Scottish Highlands</i> or tackle <i>Ben Nevis</i>, the UK’s tallest mountain.</li>
+<li>Go kayaking or paddleboarding on the lochs for a peaceful yet thrilling experience.</li>
+<li>Try mountain biking in <i>Glentress Forest</i> or <i>Fort William</i>, world-famous for their trails.</li>
+<li>Experience coasteering, rock climbing, or canyoning for an adrenaline rush.</li>
+<li>Embark on a wildlife safari in the <i>Cairngorms</i> to spot red deer, eagles, and otter.</b></li>
+
+</ul>
+<hr>
+
+<h3>For leisure and relaxation</h3>
+<p align = center>
+<img src="https://images.unsplash.com/photo-1562663858-5195c8075927?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Tm9ydGglMjBDb2FzdCUyMDUwMHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://plus.unsplash.com/premium_photo-1739452120316-77ca202308f9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Ym90YW5pY2FsJTIwZ2FyZGVucyUyMGluJTIwRWRpbmJ1cmdofGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1605558162119-2de4d9ff8130?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2hhcm1pbmclMjBzZWFzaWRlJTIwdmlsbGFnZXMlMjBzY290bGFuZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+</p>
+<ul style = "list-style-type: disc">
+<li><b>Take a scenic drive along the <i>North Coast 500</i>, one of the world’s most beautiful routes.</b></li>
+<li><b>Stroll through botanical gardens in Edinburgh or visit tranquil lochs and glens.</b></li>
+<li><b>Enjoy afternoon tea or whisky tasting in a cozy country inn.</b></li>
+<li><b>Relax in charming seaside villages like <i>Oban</i> or <i>St Andrews</i>, surrounded by stunning views.</b></li>
+
+</ul>
+
+
+<hr>
+
+<h3>For the foodies</h3>
+<p align = center>
+<img src="https://media.istockphoto.com/id/466346573/photo/plated-haggis-sweede-and-potatomeal.webp?a=1&b=1&s=612x612&w=0&k=20&c=18XhofyKyRsIYEtOLbt4fb2kR6i0mmHW7Zi7-THmMCY=" alt="PetShop2" width=200 height=150>
+<img src="https://plus.unsplash.com/premium_photo-1760559944779-7a8fb49d754f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8R2xhc2dvdyVFMiU4MCU5OXMlMjBCYXJyYXMlMjBNYXJrZXR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://images.unsplash.com/photo-1725168098526-cc06b16c0109?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c2VhZm9vZCUyMGluJTIwT2JhbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="PetShop2" width=200 height=150>
+<img src="https://media.istockphoto.com/id/1066103374/photo/detail-of-copper-distillery-pot-stills-process-of-whisky-making.webp?a=1&b=1&s=612x612&w=0&k=20&c=bXypJt6sG-IJJRPaBdDgxPs9JVbBiqDe_to2MoLwo-E=" alt="PetShop2" width=200 height=150>
+</p>
+<ul style = "list-style-type: disc">
+<li><b>Try traditional favourites like haggis, neeps, and tatties or creamy Cullen skink.</b></li>
+<li><b>Visit Edinburgh Farmers’ Market and Glasgow’s Barras Market for local delicacies and street food.</b></li>
+<li><b>Savour fresh seafood in Oban, Mallaig, and the Isle of Skye.</b></li>
+<li><b>Tour distilleries in Speyside and Islay to sample world-famous Scotch whisky.</b></li>
+</ul>
+
+<hr>
+
+ <footer>Copyright &copy; The Voyager</footer>
+  </body>
+</html>
+
